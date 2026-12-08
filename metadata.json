@@ -1,0 +1,8 @@
+{
+  "name": "Remix Royal Ludo Parlour",
+  "description": "Traditional 15x15 Ludo board game featuring 2-4 player modes, smart AI opponents, offline pass-and-play, and real-time online multiplayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
